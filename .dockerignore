@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.env
+downloads/
+config/
+.cache/
+settings.json
+.assets/
